@@ -257,7 +257,7 @@ function deadlineCopter(api) {
     label(ctx, `DISTANCE ${Math.floor(distance)} m`, 12, 16, { size: 13, color: "#3dff5c" });
     label(ctx, `BEST ${best} m`, W - 12, 16, { size: 13, color: "#3dff5c", align: "right" });
     if (mode === "title") {
-      overlay(ctx, "DEADLINE COPTER", ["hold to fly up · let go to drop", "dodge the NaNs, the OOMs and Reviewer 2", "click, tap or press SPACE to start"]);
+      overlay(ctx, "DEADLINE COPTER", ["hold to fly up, let go to drop", "dodge the NaNs, the OOMs and Reviewer 2", "click, tap or press SPACE to start"]);
     }
     if (mode === "dead") {
       overlay(ctx, "CRASHED!", [
@@ -492,7 +492,7 @@ function citationSnake(api) {
     }
     if (mode === "dead") {
       panel("DESK REJECT!", [
-        `citations: ${score} · h-index: ${Math.floor(Math.sqrt(score))}`,
+        `citations: ${score} | h-index: ${Math.floor(Math.sqrt(score))}`,
         newBest ? "★ NEW PERSONAL BEST ★" : `best: ${best}`,
         since > 0.5 ? "press an arrow or tap to resubmit" : "",
       ]);
@@ -755,7 +755,7 @@ function whackAReviewer(api) {
     label(ctx, `BEST ${best}`, W - 12, 17, { size: 13, color: "#fff", align: "right" });
 
     if (mode === "title") {
-      overlay(ctx, "WHACK-A-REVIEWER", ["bonk Reviewer 2 (+1)  ·  gold reviewers +3", "don't bonk the Area Chair (-2)!", "click, tap or press 1–9 to start"], { tint: "rgba(0, 0, 0, 0.45)" });
+      overlay(ctx, "WHACK-A-REVIEWER", ["bonk Reviewer 2 (+1), gold reviewers (+3)", "don't bonk the Area Chair (-2)!", "click, tap or press 1–9 to start"], { tint: "rgba(0, 0, 0, 0.45)" });
     }
     if (mode === "dead") {
       overlay(ctx, "TIME'S UP!", [
@@ -947,7 +947,7 @@ export function createArcade({ sfx, reducedMotion = false }) {
   function renderScores() {
     scoreLine.replaceChildren(
       "Your high scores: ",
-      ...GAMES.flatMap((def, i) => [i ? " · " : "", h("b", {}, def.title), ` ${scores.get(def.id)}${def.unit}`]),
+      ...GAMES.flatMap((def, i) => [i ? " | " : "", h("b", {}, def.title), ` ${scores.get(def.id)}${def.unit}`]),
     );
   }
 

@@ -341,8 +341,9 @@ button {
 }
 
 [data-look="default"] .contact li + li::before {
-  content: "·";
-  padding: 0 0.55em;
+  content: "/";
+  content: "/" / ""; /* empty alt text: screen readers skip the slash */
+  padding: 0 0.5em;
   color: var(--muted);
 }
 

@@ -15,6 +15,7 @@ const LABELS = [
   ["summer school", /summer school/i],
   ["reviewing", /review/i],
   ["awards", /award|prize|gold reviewer/i],
+  ["patents", /\bpatent/i],
   ["grad school", /ph\.d\.|master's degree/i],
 ];
 

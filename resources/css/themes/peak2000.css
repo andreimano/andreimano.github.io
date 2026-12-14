@@ -704,12 +704,12 @@
 }
 
 [data-look="peak2000"] .section h2::before {
-  content: "✧･ﾟ: *✧ ";
+  content: "✧+°: *✧ ";
   color: #5cf8ff;
 }
 
 [data-look="peak2000"] .section h2::after {
-  content: " ✧* :･ﾟ✧";
+  content: " ✧* :°+✧";
   color: #5cf8ff;
 }
 

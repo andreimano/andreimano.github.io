@@ -671,7 +671,7 @@ export function lossLandscape3D(api) {
     if (mode === "title") {
       overlay(ctx, "LOSS LANDSCAPE 3D", [
         "a first-person debugger",
-        "WASD / arrows to move · SPACE or click to fire ideas",
+        "WASD / arrows to move, SPACE or click to fire ideas",
         "click, tap or press SPACE to start",
       ]);
     }
@@ -685,7 +685,7 @@ export function lossLandscape3D(api) {
     if (mode === "scooped") {
       overlay(ctx, "SCOOPED!", [
         "every idea you tried was already published",
-        newBest ? `you lasted ${lasted} s · ★ NEW BEST ★` : `you lasted ${lasted} s (best: ${best} s)`,
+        newBest ? `you lasted ${lasted} s (★ NEW BEST ★)` : `you lasted ${lasted} s (best: ${best} s)`,
         "a friendly tribute to a true pioneer:",
         "some ideas really did come first.",
         since > 0.6 ? "click, tap or press SPACE to try again" : "",
