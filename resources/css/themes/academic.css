@@ -184,10 +184,6 @@
   font-size: 1.1em;
 }
 
-[data-look="seriousAcademic"] .sep {
-  padding: 0 0.25em;
-}
-
 [data-look="seriousAcademic"] .contact {
   order: 3;
   display: flex;
@@ -360,6 +356,10 @@
   content: ".";
 }
 
+[data-look="seriousAcademic"] .pub-venue + .pub-venue::before {
+  content: " Also in ";
+}
+
 [data-look="seriousAcademic"] .venue-short,
 [data-look="seriousAcademic"] .venue-long {
   font-style: italic;
@@ -383,6 +383,23 @@
 
 [data-look="seriousAcademic"] .pub-note::after {
   content: ")";
+}
+
+/* Abstracts: a boxed link like the others, then the text set like a LaTeX abstract */
+[data-look="seriousAcademic"] .pub-abstract summary {
+  margin-top: 3px;
+  font-size: 0.85em;
+  font-variant: small-caps;
+  outline: 1px solid #00ffff;
+}
+
+[data-look="seriousAcademic"] .pub-abstract summary:hover {
+  background: rgba(0, 255, 255, 0.18);
+}
+
+[data-look="seriousAcademic"] .pub-abstract p {
+  margin: 4px 1.5em 10px;
+  font-size: 0.9em;
 }
 
 /* Patents: numbered on their own ([P1], [P2]), and no "In" before the patent number */

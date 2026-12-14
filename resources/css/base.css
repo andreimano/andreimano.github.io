@@ -102,6 +102,17 @@ button {
   display: none;
 }
 
+/* Paper abstracts are <details> elements; each theme styles the "Abstract" toggle. */
+.pub-abstract summary {
+  width: fit-content;
+  cursor: pointer;
+  list-style: none;
+}
+
+.pub-abstract summary::-webkit-details-marker {
+  display: none;
+}
+
 @media (prefers-reduced-motion: no-preference) {
   html {
     scroll-behavior: smooth;
@@ -312,11 +323,6 @@ button {
   text-decoration-color: currentColor;
 }
 
-[data-look="default"] .sep {
-  padding: 0 0.3em;
-  color: var(--muted);
-}
-
 [data-look="default"] .tagline {
   max-width: var(--prose);
   margin: 1.1rem 0 0;
@@ -333,29 +339,11 @@ button {
 [data-look="default"] .contact {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.2rem 0;
+  gap: 0.3rem 1.1rem;
   margin: 1.25rem 0 0;
   padding: 0;
   list-style: none;
   font-size: 0.95rem;
-}
-
-[data-look="default"] .contact li + li::before {
-  content: "/";
-  content: "/" / ""; /* empty alt text: screen readers skip the slash */
-  padding: 0 0.5em;
-  color: var(--muted);
-}
-
-/* Where the list can wrap, a separator could start a line: use spacing instead. */
-@media (max-width: 60rem) {
-  [data-look="default"] .contact {
-    gap: 0.3rem 1.1rem;
-  }
-
-  [data-look="default"] .contact li + li::before {
-    content: none;
-  }
 }
 
 /* Sections --------------------------------------------------------------- */
@@ -519,6 +507,37 @@ button {
   font-weight: 600;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+[data-look="default"] .pub-abstract {
+  margin-top: 0.25rem;
+}
+
+[data-look="default"] .pub-abstract summary {
+  color: var(--muted);
+  font-size: 0.85rem;
+}
+
+[data-look="default"] .pub-abstract summary:hover {
+  color: var(--accent);
+}
+
+[data-look="default"] .pub-abstract summary::after {
+  content: " +";
+}
+
+[data-look="default"] .pub-abstract[open] summary::after {
+  content: " −";
+}
+
+[data-look="default"] .pub-abstract p {
+  max-width: var(--prose);
+  margin: 0.4rem 0 0.3rem;
+  padding-left: 0.9rem;
+  border-left: 2px solid var(--rule);
+  color: var(--ink-2);
+  font-size: 0.92rem;
+  line-height: 1.55;
 }
 
 /* Colophon --------------------------------------------------------------- */

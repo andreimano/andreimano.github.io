@@ -333,6 +333,30 @@
   content: "]";
 }
 
+[data-look="solarized"] .pub-abstract summary {
+  color: var(--sz-base01);
+  text-transform: lowercase;
+}
+
+[data-look="solarized"] .pub-abstract summary:hover {
+  color: var(--sz-base1);
+}
+
+[data-look="solarized"] .pub-abstract summary::before {
+  content: "[+] ";
+}
+
+[data-look="solarized"] .pub-abstract[open] summary::before {
+  content: "[-] ";
+}
+
+[data-look="solarized"] .pub-abstract p {
+  margin: 2px 0 8px;
+  padding-left: 2ch;
+  border-left: 1px solid var(--sz-base02);
+  color: var(--sz-base0);
+}
+
 [data-look="solarized"] .colophon p {
   margin: 0;
 }

@@ -171,11 +171,6 @@
   text-decoration: underline dotted;
 }
 
-[data-look="blog2010"] .sep {
-  padding: 0 0.35em;
-  color: var(--bs-coral);
-}
-
 [data-look="blog2010"] .bs-tabs {
   grid-area: tabs;
   margin-bottom: 34px;
@@ -424,6 +419,34 @@
   font-style: normal;
   letter-spacing: 0.08em;
   text-transform: uppercase;
+}
+
+[data-look="blog2010"] .pub-abstract summary {
+  margin-top: 2px;
+  color: var(--bs-teal);
+  font: bold 12px var(--bs-sans);
+}
+
+[data-look="blog2010"] .pub-abstract summary:hover {
+  text-decoration: underline;
+}
+
+[data-look="blog2010"] .pub-abstract summary::after {
+  content: " »";
+}
+
+[data-look="blog2010"] .pub-abstract[open] summary::after {
+  content: " «";
+}
+
+[data-look="blog2010"] .pub-abstract p {
+  margin: 6px 0 4px;
+  padding: 8px 12px;
+  border-left: 3px solid var(--bs-mint);
+  background: var(--bs-mint-soft);
+  color: var(--bs-text);
+  font-size: 13px;
+  line-height: 1.55;
 }
 
 /* Sidebar ------------------------------------------------------------------------ */
