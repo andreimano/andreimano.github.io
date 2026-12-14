@@ -492,7 +492,7 @@ function citationSnake(api) {
     }
     if (mode === "dead") {
       panel("DESK REJECT!", [
-        `citations: ${score} | h-index: ${Math.floor(Math.sqrt(score))}`,
+        `citations: ${score}, h-index: ${Math.floor(Math.sqrt(score))}`,
         newBest ? "★ NEW PERSONAL BEST ★" : `best: ${best}`,
         since > 0.5 ? "press an arrow or tap to resubmit" : "",
       ]);
@@ -947,7 +947,7 @@ export function createArcade({ sfx, reducedMotion = false }) {
   function renderScores() {
     scoreLine.replaceChildren(
       "Your high scores: ",
-      ...GAMES.flatMap((def, i) => [i ? " | " : "", h("b", {}, def.title), ` ${scores.get(def.id)}${def.unit}`]),
+      ...GAMES.flatMap((def, i) => [i ? ", " : "", h("b", {}, def.title), ` ${scores.get(def.id)}${def.unit}`]),
     );
   }
 

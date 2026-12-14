@@ -297,11 +297,6 @@
   color: #8bff5c;
 }
 
-[data-look="peak2000"] .sep {
-  padding: 0 0.4em;
-  color: #ff5cf4;
-}
-
 [data-look="peak2000"] .tagline {
   margin: 0 0 14px;
   font-size: 16px;
@@ -704,12 +699,12 @@
 }
 
 [data-look="peak2000"] .section h2::before {
-  content: "✧+°: *✧ ";
+  content: "✧*+✧ ";
   color: #5cf8ff;
 }
 
 [data-look="peak2000"] .section h2::after {
-  content: " ✧* :°+✧";
+  content: " ✧+*✧";
   color: #5cf8ff;
 }
 
@@ -858,6 +853,39 @@
 
 [data-look="peak2000"] .pub-note::before {
   content: "🔥 ";
+}
+
+[data-look="peak2000"] .pub-abstract summary {
+  margin-top: 3px;
+  color: #5cf8ff;
+  cursor: var(--p2k-cursor-link);
+  font: bold 12px var(--p2k-ui);
+  text-decoration: underline;
+}
+
+[data-look="peak2000"] .pub-abstract summary:hover {
+  color: #fff35c;
+}
+
+[data-look="peak2000"] .pub-abstract summary::before {
+  content: "📜 ";
+}
+
+[data-look="peak2000"] .pub-abstract summary::after {
+  content: " (click 2 read!)";
+}
+
+[data-look="peak2000"] .pub-abstract[open] summary::after {
+  content: " (click 2 hide)";
+}
+
+[data-look="peak2000"] .pub-abstract p {
+  margin: 5px 0 2px;
+  padding: 6px 8px;
+  border: 1px dashed #5cf8ff;
+  background: #000033;
+  color: #d8d8ff;
+  font: 12px/1.45 var(--p2k-ui);
 }
 
 /* Arcade ---------------------------------------------------------------------- */

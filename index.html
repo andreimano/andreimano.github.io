@@ -65,7 +65,7 @@
         <div class="intro">
           <h1 class="name">Andrei Manolache</h1>
           <p class="role">
-            <a href="https://imprs.is.mpg.de/">IMPRS-IS</a> and <a href="https://ellis.eu/">ELLIS</a> PhD student&nbsp;<span class="sep" aria-hidden="true">/</span>
+            <a href="https://imprs.is.mpg.de/">IMPRS-IS</a> and <a href="https://ellis.eu/">ELLIS</a> PhD student,
             ML&nbsp;researcher at <a href="https://bit-ml.github.io/">Bitdefender</a>
           </p>
           <p class="tagline">
@@ -102,15 +102,16 @@
               Software Engineer for <a href="https://www.nxp.com/">NXP Semiconductors</a>.
             </p>
             <p>
-              I've served as a reviewer for EMNLP 2022, ICML 2022/2023/2024/2026,
-              NeurIPS 2022/2023/2024/2025. I got a Best Reviewer award for NeurIPS 2022, 2023 and 2024,
-              and was named a Gold Reviewer at ICML 2026.
+              My Ph.D. research asks when, and whether, a deep learning model should have an inductive bias such as
+              symmetry or locality built in. It doesn't have to be all or nothing: a bias that conflicts with the data
+              can be relaxed, for example by learning to rewire the input graph or by treating equivariance as a
+              constraint during training, while a bias that fits the data but makes training harder can be kept exact
+              if the optimizer, architecture and objective are aligned with it. My Master's thesis was on deep anomaly
+              detection in text (<a href="resources/files/msc_thesis_manolache.pdf">full thesis</a>).
             </p>
             <p>
-              My Ph.D. research focuses on the design and development of Geometric Deep Learning methods where the
-              robustness and trustworthiness of such models are an integral part of the research. My Master's thesis
-              involved deep anomaly detection in text
-              (<a href="resources/files/msc_thesis_manolache.pdf">full thesis</a>).
+              I've served as a reviewer for EMNLP 2022, ICML 2022–2024 and 2026, and NeurIPS 2022–2025. I got a Best
+              Reviewer award for NeurIPS 2022, 2023 and 2024, and was named a Gold Reviewer at ICML 2026.
             </p>
           </div>
         </section>
@@ -119,6 +120,10 @@
           <h2 id="news-title">News</h2>
           <div class="section-body">
             <ol class="news" id="news-list">
+              <li>
+                <time datetime="2026-12-12">Dec 12, 2026</time>
+                <p>Our NeurIPS 2026 paper <a href="https://arxiv.org/abs/2608.11937">Distillation of Foundation Models for Time-dependent PDEs</a> was also an Oral 📢 at the <a href="https://neurips.cc/virtual/2026/workshop/137629">Sim2Science</a> workshop, and was presented simultaneously in Paris and Sydney!</p>
+              </li>
               <li>
                 <time datetime="2026-10-05">Oct 5, 2026</time>
                 <p>Our paper <a href="https://arxiv.org/abs/2609.08381">Equivariance Breaks the Learning Rate</a> has been accepted as an Oral 📢 at the NeurIPS 2026 workshop on <a href="https://neurips.cc/virtual/2026/workshop/137625">Representations for the Physical Sciences</a>!</p>
@@ -252,36 +257,65 @@
                   <a class="pub-title" href="https://arxiv.org/abs/2608.11937">Distillation of Foundation Models for Time-dependent PDEs</a>
                   <span class="pub-authors">Daniel Musekamp, Boshra Ariguib, <strong>Andrei Manolache</strong>, Mathias Niepert</span>
                   <span class="pub-venue"><span class="venue-short">NeurIPS 2026</span><span class="venue-long">The Fortieth Annual Conference on Neural Information Processing Systems</span></span>
-                </li>
-                <li class="pub">
-                  <a class="pub-title" href="https://arxiv.org/abs/2605.18552">Protein Fold Classification at Scale: Benchmarking and Pretraining</a>
-                  <span class="pub-authors">Dexiong Chen*, <strong>Andrei Manolache</strong>*, Mathias Niepert, Karsten Borgwardt</span>
-                  <span class="pub-venue"><span class="venue-short">ICML 2026</span><span class="venue-long">The Forty-third International Conference on Machine Learning</span> <em class="pub-note">Oral</em></span>
-                </li>
-                <li class="pub">
-                  <a class="pub-title" href="https://arxiv.org/abs/2509.22468">Learning the Neighborhood: Contrast-Free Multimodal Self-Supervised Molecular Graph Pretraining</a>
-                  <span class="pub-authors">Boshra Ariguib, Mathias Niepert, <strong>Andrei Manolache</strong></span>
-                  <span class="pub-venue"><span class="venue-short">ICML 2026</span><span class="venue-long">The Forty-third International Conference on Machine Learning</span></span>
+                  <span class="pub-venue"><span class="venue-short">NeurIPS 2026 Sim2Science Workshop</span><span class="venue-long">Sim2Science: ML with Imperfect Scientific Models (NeurIPS 2026 Workshop)</span> <em class="pub-note">Oral</em></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Foundation models for time-dependent partial differential equations (PDEs) are trained on large and diverse collections of physical systems and can generalize effectively to new downstream tasks. After fine-tuning on only a few trajectories from a target domain, they can achieve strong accuracy in low-data regimes. However, these models are typically large and computationally intensive, limiting their usefulness as fast surrogates for numerical solvers. We propose Teacher Rollout Extension (TREX), a knowledge distillation framework that transfers the predictive capability of a pretrained foundation model into a compact and efficient student. Starting from a fine-tuned teacher, TREX augments limited downstream data by generating long synthetic trajectories through teacher rollouts, optionally with periodic noise injection. This procedure samples from the teacher-induced rollout distribution without requiring explicit knowledge of the initial-condition distribution, while exposing the student to long-horizon states and local recovery behavior around states encountered during autoregressive prediction. The student can further incorporate task-specific inductive biases, such as equivariance, that the teacher does not necessarily enforce. We evaluate TREX on multiple PDE benchmarks. The resulting students can match or surpass the teacher's accuracy while reducing the number of parameters by several orders of magnitude and achieving more than an order-of-magnitude speedup in inference.</p>
+                  </details>
                 </li>
                 <li class="pub">
                   <a class="pub-title" href="https://arxiv.org/abs/2609.08381">Equivariance Breaks the Learning Rate</a>
                   <span class="pub-authors"><strong>Andrei Manolache</strong>, Mathias Niepert</span>
                   <span class="pub-venue"><span class="venue-short">NeurIPS 2026 RPS Workshop</span><span class="venue-long">Representations for the Physical Sciences (NeurIPS 2026 Workshop)</span> <em class="pub-note">Oral</em></span>
-                </li>
-                <li class="pub">
-                  <a class="pub-title" href="https://arxiv.org/abs/2605.27662">How the Optimizer Shapes Learned Solutions in Equivariant Neural Networks</a>
-                  <span class="pub-authors">Teodor-Mihai Stupariu, <strong>Andrei Manolache</strong></span>
-                  <span class="pub-venue"><span class="venue-short">ICML 2026 Workshop on Weight-Space Symmetries</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Equivariant networks are commonly trained with Adam, yet recent work reports that matrix structured optimizers such as Muon can perform better, with the reasons for these gains only partly understood. We identify one source of this difference inside equivariant layers. An equivariant layer learns one channel mixing matrix <i>W</i><sub><i>l</i></sub> per degree <i>l</i>, which we call an irrep block, and shares it across the 2<i>l</i>+1 components, giving the expanded map <i>W</i><sub><i>l</i></sub> ⊗ <i>I</i><sub>2<i>l</i>+1</sub>. This sharing sums gradient contributions across components and can produce different update scales under SGD. Adam's entrywise normalization reduces sensitivity to gradient scale, but neither optimizer directly controls the effective step size of each block. A single learning rate can therefore produce different effective step sizes across blocks. Muon instead controls the effective step size by approximately equalizing the singular values of each momentum matrix. We normalize each irrep block update by a single scalar, preserving its singular value ratios while letting the learning rate control its size. We implement this with spectral normalization or a simpler root-mean-square normalization. We evaluate spectral normalization in a controlled SO(3)-equivariant model with a matched non-equivariant model. In this setting, the step size mismatch grows with width in the equivariant model but not in the non-equivariant model. We evaluate both variants across molecular force prediction on the rMD17 and MD22 datasets, QM9 molecular property prediction, and charged particle dynamics. Across these applications, block normalization generally improves Adam and closes part of its gap to Muon. These results highlight an overlooked interaction between equivariant architectures and their optimizers. Studying and designing the two together may help explain and address training difficulties often attributed to equivariance itself.</p>
+                  </details>
                 </li>
                 <li class="pub">
                   <a class="pub-title" href="https://arxiv.org/abs/2609.38385">Fine-Tuning Diffusion Language Models with Context Selection and Target Weighting</a>
                   <span class="pub-authors">Loay Mualem, Lluís Pastor-Pérez, Vinh Tong, <strong>Andrei Manolache</strong>, Tanja Bien, Steffen Staab, Mathias Niepert</span>
                   <span class="pub-venue"><span class="venue-short">arXiv preprint</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Supervised fine-tuning of discrete diffusion language models masks some response tokens and trains the model to recover their original values from the visible context. The masking pattern therefore determines both the context available to the model and the tokens it learns to predict. Uniform random masking does not explicitly account for the interaction between these choices. We introduce GoldiMask, which selects tokens to reveal as context by approximately maximizing a submodular objective. This objective uses model signals to balance the benefit of revealing tokens against their value as prediction targets. GoldiMask then weights the remaining targets according to how they benefit from the selected context and their remaining learning potential. Across three backbones and three training datasets, GoldiMask achieves the highest average accuracy in most evaluated settings, demonstrating gains on both reasoning and code generation. Component ablations show that both context selection and target weighting contribute to the gains. GoldiMask also reduces decoding iterations on GSM8K and MATH-500 under confidence-threshold parallel decoding, while maintaining comparable accuracy at higher confidence thresholds.</p>
+                  </details>
+                </li>
+                <li class="pub">
+                  <a class="pub-title" href="https://arxiv.org/abs/2605.18552">Protein Fold Classification at Scale: Benchmarking and Pretraining</a>
+                  <span class="pub-authors">Dexiong Chen*, <strong>Andrei Manolache</strong>*, Mathias Niepert, Karsten Borgwardt</span>
+                  <span class="pub-venue"><span class="venue-short">ICML 2026</span><span class="venue-long">The Forty-third International Conference on Machine Learning</span> <em class="pub-note">Oral</em></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Classifying protein topology is essential for deciphering biological function, but progress is held back by the lack of large-scale benchmarks that avoid duplicates and by models that do not scale well. We introduce TEDBench, a large-scale, non-redundant benchmark for protein fold classification constructed from the Encyclopedia of Domains (TED) and Foldseek-clustered AlphaFold structures. We show that on TEDBench, current protein representation learning methods either require very large models or fail to deliver strong performance. To address this challenge, we propose Masked Invariant Autoencoders (MiAE), a self-supervised framework for protein structure representation learning. MiAE uses an extremely high masking ratio of up to 90% with an SE(3)-invariant encoder and a lightweight decoder that reconstructs backbone coordinates from the latent representation and mask tokens. MiAE scales well and outperforms supervised counterparts and state-of-the-art baselines on TEDBench, establishing a strong recipe for protein fold classification. To test transfer beyond AlphaFold structures, we further benchmark on a curated dataset from experimental structures of CATH v4.4. TEDBench is available at https://github.com/BorgwardtLab/TEDBench.</p>
+                  </details>
+                </li>
+                <li class="pub">
+                  <a class="pub-title" href="https://arxiv.org/abs/2509.22468">Learning the Neighborhood: Contrast-Free Multimodal Self-Supervised Molecular Graph Pretraining</a>
+                  <span class="pub-authors">Boshra Ariguib, Mathias Niepert, <strong>Andrei Manolache</strong></span>
+                  <span class="pub-venue"><span class="venue-short">ICML 2026</span><span class="venue-long">The Forty-third International Conference on Machine Learning</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>High-quality molecular representations are essential for property prediction and molecular design, yet large labeled datasets remain scarce. While self-supervised pretraining on molecular graphs has shown promise, many existing approaches either depend on hand-crafted augmentations or complex generative objectives, and often rely solely on 2D topology, leaving valuable 3D structural information underutilized. To address this gap, we introduce C-FREE (Contrast-Free Representation learning on Ego-nets), a simple framework that integrates 2D graphs with ensembles of 3D conformers. C-FREE learns molecular representations by predicting subgraph embeddings from their complementary neighborhoods in the latent space, using fixed-radius ego-nets as modeling units across different conformers. This design allows us to integrate both geometric and topological information within a hybrid Graph Neural Network (GNN)-Transformer backbone, without negatives, positional encodings, or expensive pre-processing. Pretraining on the GEOM dataset, which provides rich 3D conformational diversity, C-FREE achieves state-of-the-art results on MoleculeNet, surpassing contrastive, generative, and other multimodal self-supervised methods. Fine-tuning across datasets with diverse sizes and molecule types further demonstrates that pretraining transfers effectively to new chemical domains, highlighting the importance of 3D-informed molecular representations.</p>
+                  </details>
+                </li>
+                <li class="pub">
+                  <a class="pub-title" href="https://arxiv.org/abs/2605.27662">How the Optimizer Shapes Learned Solutions in Equivariant Neural Networks</a>
+                  <span class="pub-authors">Teodor-Mihai Stupariu, <strong>Andrei Manolache</strong></span>
+                  <span class="pub-venue"><span class="venue-short">ICML 2026 Workshop on Weight-Space Symmetries</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Equivariant neural networks encode geometric symmetries by construction, yet they are often difficult to optimize and can underperform less constrained architectures. A growing body of work addresses this through architectural modifications such as constraint relaxation or approximate equivariance, while the role of the optimizer remains comparatively underexplored. We study this direction by comparing Muon and Adam across several equivariant and geometric architectures under pointcloud and molecular learning settings. On ModelNet40, where the comparison is clearest, Muon consistently improves over Adam across all architectures considered. We then analyze the trained ModelNet40 checkpoints through Hessian estimates, loss surface visualizations, and spectral properties of learned weights and intermediate representations. The checkpoints reached by Muon have larger Hessian curvature summaries but more regular loss surfaces, and their learned weights and representations have higher stable and effective ranks. These observations suggest that the interaction between optimizer design and geometric inductive bias deserves further attention from the community.</p>
+                  </details>
                 </li>
                 <li class="pub">
                   <a class="pub-title" href="https://arxiv.org/abs/2601.18917">GraIP: A Benchmarking Framework For Neural Graph Inverse Problems</a>
                   <span class="pub-authors">Semih Cantürk, <strong>Andrei Manolache</strong>, Arman Mielke, Chendi Qian, Antoine Siraudin, Christopher Morris, Mathias Niepert, Guy Wolf</span>
                   <span class="pub-venue"><span class="venue-short">arXiv preprint</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>A wide range of graph learning tasks, such as structure discovery, temporal graph analysis, and combinatorial optimization, focus on inferring graph structures from data, rather than making predictions on given graphs. However, the respective methods to solve such problems are often developed in an isolated, task-specific manner and thus lack a unifying theoretical foundation. Here, we provide a stepping stone towards the formation of such a foundation and further development by introducing the Neural Graph Inverse Problem (GraIP) conceptual framework, which formalizes and reframes a broad class of graph learning tasks as inverse problems. Unlike discriminative approaches that directly predict target variables from given graph inputs, the GraIP paradigm addresses inverse problems, i.e., it relies on observational data and aims to recover the underlying graph structure by reversing the forward process, such as message passing or network dynamics, that produced the observed outputs. We demonstrate the versatility of GraIP across various graph learning tasks, including rewiring, causal discovery, and neural relational inference. We also propose benchmark datasets and metrics for each GraIP domain considered, and characterize and empirically evaluate existing baseline methods used to solve them. Overall, our unifying perspective bridges seemingly disparate applications and provides a principled approach to structural learning in constrained and combinatorial settings while encouraging cross-pollination of existing methods across graph inverse problems.</p>
+                  </details>
                 </li>
               </ol>
             </div>
@@ -293,11 +327,19 @@
                   <a class="pub-title" href="https://openreview.net/forum?id=NM4emKloy6">Learning (Approximately) Equivariant Networks via Constrained Optimization</a>
                   <span class="pub-authors"><strong>Andrei Manolache</strong>, Luiz F. O. Chamon, Mathias Niepert</span>
                   <span class="pub-venue"><span class="venue-short">NeurIPS 2025</span><span class="venue-long">The Thirty-ninth Annual Conference on Neural Information Processing Systems</span> <em class="pub-note">Oral</em></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Equivariant neural networks are designed to respect symmetries through their architecture, boosting generalization and sample efficiency when those symmetries are present in the data distribution. Real-world data, however, often departs from perfect symmetry because of noise, structural variation, measurement bias, or other symmetry-breaking effects. Strictly equivariant models may struggle to fit the data, while unconstrained models lack a principled way to leverage partial symmetries. Even when the data is fully symmetric, enforcing equivariance can hurt training by limiting the model to a restricted region of the parameter space. Guided by homotopy principles, where an optimization problem is solved by gradually transforming a simpler problem into a complex one, we introduce Adaptive Constrained Equivariance (ACE), a constrained optimization approach that starts with a flexible, non-equivariant model and gradually reduces its deviation from equivariance. This gradual tightening smooths training early on and settles the model at a data-driven equilibrium, balancing between equivariance and non-equivariance. Across multiple architectures and tasks, our method consistently improves performance metrics, sample efficiency, and robustness to input perturbations compared with strictly equivariant models and heuristic equivariance relaxations.</p>
+                  </details>
                 </li>
                 <li class="pub">
                   <a class="pub-title" href="https://openreview.net/forum?id=RJL55A0Nzo">ChronoGraph: A Real-World Graph-Based Multivariate Time Series Dataset</a>
                   <span class="pub-authors">Luțu Adrian-Cătălin, Ioana Pintilie, Elena Burceanu, <strong>Andrei Manolache</strong></span>
                   <span class="pub-venue"><span class="venue-short">NeurIPS 2025 BERT2S Workshop</span><span class="venue-long">Recent Advances in Time Series Foundation Models: Have We Reached the 'BERT Moment'? (NeurIPS 2025 Workshop)</span> <em class="pub-note">Oral</em></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>We present ChronoGraph, a graph-structured multivariate time series forecasting dataset built from real-world production microservices. Each node is a service that emits a multivariate stream of system-level performance metrics, capturing CPU, memory, and network usage patterns, while directed edges encode dependencies between services. The primary task is forecasting future values of these signals at the service level. In addition, ChronoGraph provides expert-annotated incident windows as anomaly labels, enabling evaluation of anomaly detection methods and assessment of forecast robustness during operational disruptions. Compared to existing benchmarks from industrial control systems or traffic and air-quality domains, ChronoGraph uniquely combines (i) multivariate time series, (ii) an explicit, machine-readable dependency graph, and (iii) anomaly labels aligned with real incidents. We report baseline results spanning forecasting models, pretrained time-series foundation models, and standard anomaly detectors. ChronoGraph offers a realistic benchmark for studying structure-aware forecasting and incident-aware evaluation in microservice systems.</p>
+                  </details>
                 </li>
               </ol>
             </div>
@@ -309,16 +351,28 @@
                   <a class="pub-title" href="https://openreview.net/forum?id=LpvSHL9lcK">Probabilistic Graph Rewiring via Virtual Nodes</a>
                   <span class="pub-authors">Chendi Qian*, <strong>Andrei Manolache</strong>*, Christopher Morris, Mathias Niepert</span>
                   <span class="pub-venue"><span class="venue-short">NeurIPS 2024</span><span class="venue-long">The Thirty-eighth Annual Conference on Neural Information Processing Systems</span></span>
-                </li>
-                <li class="pub">
-                  <a class="pub-title" href="https://arxiv.org/abs/2310.02156">Probabilistically Rewired Message-Passing Neural Networks</a>
-                  <span class="pub-authors">Chendi Qian*, <strong>Andrei Manolache</strong>*, Kareem Ahmed, Zhe Zeng, Guy Van den Broeck, Mathias Niepert, Christopher Morris</span>
-                  <span class="pub-venue"><span class="venue-short">ICLR 2024</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Message-passing graph neural networks (MPNNs) have emerged as a powerful paradigm for graph-based machine learning. Despite their effectiveness, MPNNs face challenges such as under-reaching and over-squashing, where limited receptive fields and structural bottlenecks hinder information flow in the graph. While graph transformers hold promise in addressing these issues, their scalability is limited due to quadratic complexity regarding the number of nodes, rendering them impractical for larger graphs. Here, we propose implicitly rewired message-passing neural networks (IPR-MPNNs), a novel approach that integrates implicit probabilistic graph rewiring into MPNNs. By introducing a small number of virtual nodes, i.e., adding additional nodes to a given graph and connecting them to existing nodes, in a differentiable, end-to-end manner, IPR-MPNNs enable long-distance message propagation, circumventing quadratic complexity. Theoretically, we demonstrate that IPR-MPNNs surpass the expressiveness of traditional MPNNs. Empirically, we validate our approach by showcasing its ability to mitigate under-reaching and over-squashing effects, achieving state-of-the-art performance across multiple graph datasets. Notably, IPR-MPNNs outperform graph transformers while maintaining significantly faster computational efficiency.</p>
+                  </details>
                 </li>
                 <li class="pub">
                   <a class="pub-title" href="https://arxiv.org/abs/2410.07981">MolMix: A Simple Yet Effective Baseline for Multimodal Molecular Representation Learning</a>
                   <span class="pub-authors"><strong>Andrei Manolache</strong>, Dragos Tantaru, Mathias Niepert</span>
                   <span class="pub-venue"><span class="venue-short">NeurIPS 2024 MLSB Workshop</span><span class="venue-long">Machine Learning in Structural Biology (NeurIPS 2024 Workshop)</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>In this work, we propose a simple transformer-based baseline for multimodal molecular representation learning, integrating three distinct modalities: SMILES strings, 2D graph representations, and 3D conformers of molecules. A key aspect of our approach is the aggregation of 3D conformers, allowing the model to account for the fact that molecules can adopt multiple conformations-an important factor for accurate molecular representation. The tokens for each modality are extracted using modality-specific encoders: a transformer for SMILES strings, a message-passing neural network for 2D graphs, and an equivariant neural network for 3D conformers. The flexibility and modularity of this framework enable easy adaptation and replacement of these encoders, making the model highly versatile for different molecular tasks. The extracted tokens are then combined into a unified multimodal sequence, which is processed by a downstream transformer for prediction tasks. To efficiently scale our model for large multimodal datasets, we utilize Flash Attention 2 and bfloat16 precision. Despite its simplicity, our approach achieves state-of-the-art results across multiple datasets, demonstrating its effectiveness as a strong baseline for multimodal molecular representation learning.</p>
+                  </details>
+                </li>
+                <li class="pub">
+                  <a class="pub-title" href="https://arxiv.org/abs/2310.02156">Probabilistically Rewired Message-Passing Neural Networks</a>
+                  <span class="pub-authors">Chendi Qian*, <strong>Andrei Manolache</strong>*, Kareem Ahmed, Zhe Zeng, Guy Van den Broeck, Mathias Niepert, Christopher Morris</span>
+                  <span class="pub-venue"><span class="venue-short">ICLR 2024</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Message-passing graph neural networks (MPNNs) emerged as powerful tools for processing graph-structured input. However, they operate on a fixed input graph structure, ignoring potential noise and missing information. Furthermore, their local aggregation mechanism can lead to problems such as over-squashing and limited expressive power in capturing relevant graph structures. Existing solutions to these challenges have primarily relied on heuristic methods, often disregarding the underlying data distribution. Hence, devising principled approaches for learning to infer graph structures relevant to the given prediction task remains an open challenge. In this work, leveraging recent progress in exact and differentiable <i>k</i>-subset sampling, we devise probabilistically rewired MPNNs (PR-MPNNs), which learn to add relevant edges while omitting less beneficial ones. For the first time, our theoretical analysis explores how PR-MPNNs enhance expressive power, and we identify precise conditions under which they outperform purely randomized approaches. Empirically, we demonstrate that our approach effectively mitigates issues like over-squashing and under-reaching. In addition, on established real-world datasets, our method exhibits competitive or superior predictive performance compared to traditional MPNN models and recent graph transformer architectures.</p>
+                  </details>
                 </li>
               </ol>
             </div>
@@ -330,16 +384,28 @@
                   <a class="pub-title" href="https://aclanthology.org/2023.emnlp-main.664">AD-NLP: A Benchmark for Anomaly Detection in Natural Language Processing</a>
                   <span class="pub-authors">Matei Bejan*, <strong>Andrei Manolache</strong>*, Marius Popescu</span>
                   <span class="pub-venue"><span class="venue-short">EMNLP 2023</span><span class="venue-long">Proceedings of the 2023 Conference on Empirical Methods in Natural Language Processing</span></span>
-                </li>
-                <li class="pub">
-                  <a class="pub-title" href="https://openreview.net/forum?id=YsHKrMPHE1">Probabilistic Task-Adaptive Graph Rewiring</a>
-                  <span class="pub-authors">Chendi Qian*, <strong>Andrei Manolache</strong>*, Kareem Ahmed, Zhe Zeng, Guy Van den Broeck, Mathias Niepert, Christopher Morris</span>
-                  <span class="pub-venue"><span class="venue-short">ICML 2023 Workshop on Differentiable Almost Everything</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Deep learning models have reignited the interest in Anomaly Detection research in recent years. Methods for Anomaly Detection in text have shown strong empirical results on ad-hoc anomaly setups that are usually made by downsampling some classes of a labeled dataset. This can lead to reproducibility issues and models that are biased toward detecting particular anomalies while failing to recognize them in more sophisticated scenarios. In the present work, we provide a unified benchmark for detecting various types of anomalies, focusing on problems that can be naturally formulated as Anomaly Detection in text, ranging from syntax to stylistics. In this way, we are hoping to facilitate research in Text Anomaly Detection. We also evaluate and analyze two strong shallow baselines, as well as two of the current state-of-the-art neural approaches, providing insights into the knowledge the neural models are learning when performing the anomaly detection task. We provide the code for evaluation, downloading, and preprocessing the dataset at https://github.com/mateibejan1/ad-nlp/.</p>
+                  </details>
                 </li>
                 <li class="pub">
                   <a class="pub-title" href="https://arxiv.org/abs/2311.01452">Time Series Anomaly Detection using Diffusion-based Models</a>
                   <span class="pub-authors">Ioana Pintilie, <strong>Andrei Manolache</strong>, Florin Brad</span>
                   <span class="pub-venue"><span class="venue-short">ICDM 2023 AI for Time Series Workshop</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Diffusion models have been recently used for anomaly detection (AD) in images. In this paper we investigate whether they can also be leveraged for AD on multivariate time series (MTS). We test two diffusion-based models and compare them to several strong neural baselines. We also extend the PA%K protocol, by computing a ROCK-AUC metric, which is agnostic to both the detection threshold and the ratio K of correctly detected points. Our models outperform the baselines on synthetic datasets and are competitive on real-world datasets, illustrating the potential of diffusion-based methods for AD in multivariate time series.</p>
+                  </details>
+                </li>
+                <li class="pub">
+                  <a class="pub-title" href="https://openreview.net/forum?id=YsHKrMPHE1">Probabilistic Task-Adaptive Graph Rewiring</a>
+                  <span class="pub-authors">Chendi Qian*, <strong>Andrei Manolache</strong>*, Kareem Ahmed, Zhe Zeng, Guy Van den Broeck, Mathias Niepert, Christopher Morris</span>
+                  <span class="pub-venue"><span class="venue-short">ICML 2023 Workshop on Differentiable Almost Everything</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Message-passing graph neural networks (MPNNs) emerged as powerful tools for processing graph-structured input. However, they operate on a fixed graph structure, ignoring potential noise and missing information. In addition, due to their purely local aggregation mechanism, they are susceptible to phenomena such as over-smoothing, over-squashing, or under-reaching. Hence, devising principled approaches for learning to focus on graph structure relevant to the given prediction task remains an open challenge. In this work, leveraging recent progress in differentiable <i>k</i>-subset sampling, we devise a novel task-adaptive graph rewiring approach, which learns to add relevant edges while omitting less beneficial ones. We empirically demonstrate on synthetic datasets that our approach effectively alleviates the issues of over-squashing and under-reaching. In addition, on established real-world datasets, we demonstrate that our method is competitive or superior to conventional MPNN models and graph transformer architectures regarding predictive performance and computational efficiency.</p>
+                  </details>
                 </li>
               </ol>
             </div>
@@ -351,16 +417,28 @@
                   <a class="pub-title" href="https://arxiv.org/abs/2112.05125">Rethinking the Authorship Verification Experimental Setups</a>
                   <span class="pub-authors">Florin Brad*, <strong>Andrei Manolache</strong>*, Elena Burceanu, Antonio Barbalau, Radu Tudor Ionescu, Marius Popescu</span>
                   <span class="pub-venue"><span class="venue-short">EMNLP 2022</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>One of the main drivers of the recent advances in authorship verification is the PAN large-scale authorship dataset. Despite generating significant progress in the field, inconsistent performance differences between the closed and open test sets have been reported. To this end, we improve the experimental setup by proposing five new public splits over the PAN dataset, specifically designed to isolate and identify biases related to the text topic and to the author's writing style. We evaluate several BERT-like baselines on these splits, showing that such models are competitive with authorship verification state-of-the-art methods. Furthermore, using explainable AI, we find that these baselines are biased towards named entities. We show that models trained without the named entities obtain better results and generalize better when tested on DarkReddit, our new dataset for authorship verification.</p>
+                  </details>
                 </li>
                 <li class="pub">
                   <a class="pub-title" href="https://arxiv.org/abs/2207.03477">VeriDark: A Large-Scale Benchmark for Authorship Verification on the Dark Web</a>
                   <span class="pub-authors"><strong>Andrei Manolache</strong>*, Florin Brad*, Antonio Barbalau, Radu Tudor Ionescu, Marius Popescu</span>
                   <span class="pub-venue"><span class="venue-short">NeurIPS 2022 Datasets and Benchmarks Track</span><span class="venue-long">Proceedings of the 36th Conference on Neural Information Processing Systems, Datasets and Benchmarks Track</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>The DarkWeb represents a hotbed for illicit activity, where users communicate on different market forums in order to exchange goods and services. Law enforcement agencies benefit from forensic tools that perform authorship analysis, in order to identify and profile users based on their textual content. However, authorship analysis has been traditionally studied using corpora featuring literary texts such as fragments from novels or fan fiction, which may not be suitable in a cybercrime context. Moreover, the few works that employ authorship analysis tools for cybercrime prevention usually employ ad-hoc experimental setups and datasets. To address these issues, we release VeriDark: a benchmark comprised of three large scale authorship verification datasets and one authorship identification dataset obtained from user activity from either Dark Web related Reddit communities or popular illicit Dark Web market forums. We evaluate competitive NLP baselines on the three datasets and perform an analysis of the predictions to better understand the limitations of such approaches. We make the datasets and baselines publicly available at https://github.com/bit-ml/VeriDark</p>
+                  </details>
                 </li>
                 <li class="pub">
                   <a class="pub-title" href="https://arxiv.org/abs/2206.15476">AnoShift: A Distribution Shift Benchmark for Unsupervised Anomaly Detection</a>
                   <span class="pub-authors">Marius Drăgoi, Elena Burceanu, Emanuela Haller, <strong>Andrei Manolache</strong>, Florin Brad</span>
                   <span class="pub-venue"><span class="venue-short">NeurIPS 2022 Datasets and Benchmarks Track</span><span class="venue-long">Proceedings of the 36th Conference on Neural Information Processing Systems, Datasets and Benchmarks Track</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Analyzing the distribution shift of data is a growing research direction in nowadays Machine Learning (ML), leading to emerging new benchmarks that focus on providing a suitable scenario for studying the generalization properties of ML models. The existing benchmarks are focused on supervised learning, and to the best of our knowledge, there is none for unsupervised learning. Therefore, we introduce an unsupervised anomaly detection benchmark with data that shifts over time, built over Kyoto-2006+, a traffic dataset for network intrusion detection. This type of data meets the premise of shifting the input distribution: it covers a large time span (10 years), with naturally occurring changes over time (eg users modifying their behavior patterns, and software updates). We first highlight the non-stationary nature of the data, using a basic per-feature analysis, t-SNE, and an Optimal Transport approach for measuring the overall distribution distances between years. Next, we propose AnoShift, a protocol splitting the data in IID, NEAR, and FAR testing splits. We validate the performance degradation over time with diverse models, ranging from classical approaches to deep learning. Finally, we show that by acknowledging the distribution shift problem and properly addressing it, the performance can be improved compared to the classical training which assumes independent and identically distributed data (on average, by up to 3% for our approach). Dataset and code are available at https://github.com/bit-ml/AnoShift/.</p>
+                  </details>
                 </li>
               </ol>
             </div>
@@ -369,14 +447,22 @@
               <h3>2021</h3>
               <ol class="pubs">
                 <li class="pub">
-                  <a class="pub-title" href="https://aclanthology.org/2021.naacl-main.25">DATE: Detecting Anomalies in Text via Self-Supervision of Transformers</a>
-                  <span class="pub-authors"><strong>Andrei Manolache</strong>, Florin Brad, Elena Burceanu</span>
-                  <span class="pub-venue"><span class="venue-short">NAACL 2021</span><span class="venue-long">Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies</span></span>
-                </li>
-                <li class="pub">
                   <a class="pub-title" href="https://arxiv.org/abs/2108.09810">ICLR 2021 Challenge for Computational Geometry &amp; Topology: Design and Results</a>
                   <span class="pub-authors">Nina Miolane, Matteo Caorsi, Umberto Lupo, Marius Guerard, Nicolas Guigui, Johan Mathe, Yann Cabanes, Wojciech Reise, Thomas Davies, António Leitão, Somesh Mohapatra, Saiteja Utpala, Shailja Shailja, Gabriele Corso, Guoxi Liu, Federico Iuricich, <strong>Andrei Manolache</strong>, and others</span>
                   <span class="pub-venue"><span class="venue-short">arXiv preprint</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>This paper presents the computational challenge on differential geometry and topology that happened within the ICLR 2021 workshop "Geometric and Topological Representation Learning". The competition asked participants to provide creative contributions to the fields of computational geometry and topology through the open-source repositories Geomstats and Giotto-TDA. The challenge attracted 16 teams in its two month duration. This paper describes the design of the challenge and summarizes its main findings.</p>
+                  </details>
+                </li>
+                <li class="pub">
+                  <a class="pub-title" href="https://aclanthology.org/2021.naacl-main.25">DATE: Detecting Anomalies in Text via Self-Supervision of Transformers</a>
+                  <span class="pub-authors"><strong>Andrei Manolache</strong>, Florin Brad, Elena Burceanu</span>
+                  <span class="pub-venue"><span class="venue-short">NAACL 2021</span><span class="venue-long">Proceedings of the 2021 Conference of the North American Chapter of the Association for Computational Linguistics: Human Language Technologies</span></span>
+                  <details class="pub-abstract">
+                    <summary>Abstract</summary>
+                    <p>Leveraging deep learning models for Anomaly Detection (AD) has seen widespread use in recent years due to superior performances over traditional methods. Recent deep methods for anomalies in images learn better features of normality in an end-to-end self-supervised setting. These methods train a model to discriminate between different transformations applied to visual data and then use the output to compute an anomaly score. We use this approach for AD in text, by introducing a novel pretext task on text sequences. We learn our DATE model end-to-end, enforcing two independent and complementary self-supervision signals, one at the token-level and one at the sequence-level. Under this new task formulation, we show strong quantitative and qualitative results on the 20Newsgroups and AG News datasets. In the semi-supervised setting, we outperform state-of-the-art results by +13.5% and +6.9%, respectively (AUROC). In the unsupervised configuration, DATE surpasses all other methods even when 10% of its training data is contaminated with outliers (compared with 0% for the others).</p>
+                  </details>
                 </li>
               </ol>
             </div>
