@@ -27,7 +27,7 @@ const AWARDS = [
 ];
 
 const SPARKLE_COLORS = ["#ff5cf4", "#5cf8ff", "#fff35c", "#8bff5c", "#ffffff"];
-const SPARKLE_GLYPHS = ["✦", "✧", "★", "✶", "·"];
+const SPARKLE_GLYPHS = ["✦", "✧", "★", "✶", "+"];
 
 const pad = (value) => String(value).padStart(2, "0");
 const pick = (list) => list[Math.floor(Math.random() * list.length)];
@@ -177,7 +177,7 @@ export function mount(site) {
             h("br"),
             `(your screen is ${width} × ${height}${width > 800 ? ", way too big!!" : ", perfect!!"})`),
           stamp && h("p", {}, `Last updated: ${stamp}`),
-          h("p", {}, "© 2026 Andrei's Homepage · all vibes reserved")),
+          h("p", {}, "© 2026 Andrei's Homepage. All vibes reserved.")),
       ),
     );
   }

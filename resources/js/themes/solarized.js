@@ -13,6 +13,7 @@ const COMMANDS = {
   about: "cat about.md",
   news: "tail -n 6 news.log",
   publications: "ls -t papers/ | xargs bibtex --pretty",
+  patents: "ls -t patents/",
 };
 
 function promptLine(command) {
@@ -84,7 +85,8 @@ export function mount(site) {
     else extras.on(portrait, "load", draw, { once: true });
   }
 
-  const papers = $$(".pub").length;
+  const papers = $$("#publications .pub").length;
+  const patents = $$("#patents .pub").length;
   const newsCount = $$("#news-list > li").length;
   const phdStart = new Date("2022-10-04T00:00:00");
   const months = Math.max(0, Math.floor((Date.now() - phdStart) / (30.44 * 86400000)));
@@ -94,7 +96,7 @@ export function mount(site) {
     ["host", "University of Stuttgart"],
     ["kernel", "equivariance-6.2.0-geometric"],
     ["uptime", uptime],
-    ["packages", `${papers} papers, ${newsCount} news items`],
+    ["packages", `${papers} papers, ${patents} patents, ${newsCount} news items`],
     ["resolution", `${window.screen.width}x${window.screen.height}`],
     ["theme", "solarized-dark"],
   ];

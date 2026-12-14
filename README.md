@@ -47,7 +47,7 @@ The chosen theme is remembered in `localStorage` (`andrei-theme`), and `?theme=<
 
 Add news as a new `<li>` at the top of `#news-list` (keep the `datetime` attribute; themes use it).
 Publications go in the matching `.pub-year` block; `venue-long` is optional and only shown by the
-serious academic theme.
+serious academic theme. Patents use the same markup in `#patents`, grouped by grant year.
 
 The email address is deliberately split across `data-mail-user` / `data-mail-host` on the contact
 link and assembled into a `mailto:` by `site.js`, so it never appears verbatim in the source.

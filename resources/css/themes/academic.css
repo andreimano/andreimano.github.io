@@ -185,7 +185,7 @@
 }
 
 [data-look="seriousAcademic"] .sep {
-  padding: 0 0.5em;
+  padding: 0 0.25em;
 }
 
 [data-look="seriousAcademic"] .contact {
@@ -383,6 +383,23 @@
 
 [data-look="seriousAcademic"] .pub-note::after {
   content: ")";
+}
+
+/* Patents: numbered on their own ([P1], [P2]), and no "In" before the patent number */
+[data-look="seriousAcademic"] #patents {
+  counter-reset: pubyear patent;
+}
+
+[data-look="seriousAcademic"] #patents .pub {
+  counter-increment: patent;
+}
+
+[data-look="seriousAcademic"] #patents .pub::before {
+  content: "[P" counter(patent) "]";
+}
+
+[data-look="seriousAcademic"] #patents .pub-venue::before {
+  content: " ";
 }
 
 /* Footnote + page number ---------------------------------------------------------- */
